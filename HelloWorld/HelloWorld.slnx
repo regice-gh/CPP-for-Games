@@ -3,6 +3,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="../AdvancedCalculator/AdvancedCalculator.vcxproj" Id="d624871c-2069-4b3e-a60a-da1af001bf83" />
   <Project Path="../auto/auto.vcxproj" Id="887db7fb-baaf-4fc4-9e23-952492eb6789" />
   <Project Path="../calculator/calculator.vcxproj" Id="d0555cd7-a967-47d4-ae5d-ef9cc93376e7" />
   <Project Path="../Enum/Enum.vcxproj" Id="b54bc280-50b0-4728-9422-0c9eb943cab1" />
