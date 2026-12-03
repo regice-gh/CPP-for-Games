@@ -4,12 +4,15 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="../AdvancedCalculator/AdvancedCalculator.vcxproj" Id="d624871c-2069-4b3e-a60a-da1af001bf83" />
+  <Project Path="../Arrays/Arrays.vcxproj" Id="09b8124e-00a1-40c6-9a3f-597f13197936" />
   <Project Path="../auto/auto.vcxproj" Id="887db7fb-baaf-4fc4-9e23-952492eb6789" />
   <Project Path="../calculator/calculator.vcxproj" Id="d0555cd7-a967-47d4-ae5d-ef9cc93376e7" />
   <Project Path="../Enum/Enum.vcxproj" Id="b54bc280-50b0-4728-9422-0c9eb943cab1" />
   <Project Path="../File IO/File IO.vcxproj" Id="9311b53c-7bc6-4bf3-b8f4-440f4a5d9c3f" />
   <Project Path="../integrals/integrals.vcxproj" Id="acbf0d21-0ffb-4466-9b7a-a299cdec5a6b" />
   <Project Path="../IO/IO.vcxproj" Id="5d557a26-530d-410b-9fc3-eaa28bf87054" />
+  <Project Path="../Pointers/Pointers.vcxproj" Id="26bec99a-955c-496a-8653-9b9981082b1e" />
+  <Project Path="../swap/swap.vcxproj" Id="268c5a36-d9d0-4414-b8e6-189cc0e79ddc" />
   <Project Path="../TypeConversion/TypeConversion.vcxproj" Id="06001eb0-663d-451d-82e8-fa05b87a9ae7" />
   <Project Path="HelloWorld.vcxproj" Id="944ac87b-c29f-4348-9f7c-7976bbe19ee6" />
 </Solution>
