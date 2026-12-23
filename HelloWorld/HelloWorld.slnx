@@ -5,6 +5,7 @@
   </Configurations>
   <Project Path="../AdvancedCalculator/AdvancedCalculator.vcxproj" Id="d624871c-2069-4b3e-a60a-da1af001bf83" />
   <Project Path="../Arrays/Arrays.vcxproj" Id="09b8124e-00a1-40c6-9a3f-597f13197936" />
+  <Project Path="../AstroidGame/AstroidGame.vcxproj" Id="c12c0185-be63-4f43-afcf-ec34e36a3762" />
   <Project Path="../auto/auto.vcxproj" Id="887db7fb-baaf-4fc4-9e23-952492eb6789" />
   <Project Path="../calculator/calculator.vcxproj" Id="d0555cd7-a967-47d4-ae5d-ef9cc93376e7" />
   <Project Path="../Dynamic Array/Dynamic Array.vcxproj" Id="6e3d6e38-3264-46a5-a116-38bcdebff985" />

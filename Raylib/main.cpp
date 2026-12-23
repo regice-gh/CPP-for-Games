@@ -3,16 +3,17 @@
 #include "rlgl.h"
 #include "raymath.h"
 
-typedef enum GameScreen { LOGO = 0, TITLE, GAMEPLAY, ENDING } GameScreen;
+enum class GameScreen { LOGO, TITLE, GAMEPLAY, ENDING };
 
 int main() {
+
 	const int screeenWidth{ 800 };
 	const int screeenHeight{ 450 };
 
 	//open window
 	InitWindow(screeenWidth, screeenHeight, "game window");
 
-	GameScreen currentScreen = LOGO;
+	GameScreen currentScreen = GameScreen::LOGO;
 
 	Vector2 ballPosition = { (float)screeenWidth / 2, (float)screeenHeight / 2 };
 
